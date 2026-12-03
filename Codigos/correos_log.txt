@@ -1,0 +1,105 @@
+==== 2026-12-03 13:30:23 ====
+Para: danna@gmail.com
+Asunto: Recibimos tu solicitud — MiNegocio Digital
+Enviado por mail(): no (revisa configuración SMTP de WAMP)
+Contenido:
+Hola Danna Yahzee Rosas Hinojosa,Recibimos tu solicitud para registrar tu negocio. Un administrador la revisará pronto. Te avisaremos por este correo cuando sea aprobada.
+
+==== 2026-12-03 13:31:28 ====
+Para: danna@gmail.com
+Asunto: ¡Tu cuenta fue aprobada! — MiNegocio Digital
+Enviado por mail(): no (revisa configuración SMTP de WAMP)
+Contenido:
+Hola Danna Yahzee Rosas Hinojosa,Tu cuenta de comerciante fue aprobada. Ya puedes iniciar sesión y crear tu negocio.
+
+==== 2026-12-03 13:34:21 ====
+Para: rey@gmail.com
+Asunto: Verifica tu cuenta en MiNegocio Digital
+Enviado por mail(): no (revisa configuración SMTP de WAMP)
+Contenido:
+Hola Rey,Tu código de verificación es:829623Vence en 15 minutos.
+
+==== 2026-12-03 13:59:59 ====
+Para: diana@gmail.com
+Asunto: Tu cuenta está lista — MiNegocio Digital
+Enviado por mail(): no (revisa configuración SMTP de WAMP)
+Contenido:
+Hola Diana Hernandez Cortez,Tu cuenta de dueño está lista. Ya puedes iniciar sesión y crear tu negocio.
+
+==== 2026-12-03 14:02:37 ====
+Para: dannayahzeerosashinojosa01@gmail.com
+Asunto: Verifica tu cuenta en MiNegocio Digital
+Enviado por mail(): no (revisa configuración SMTP de WAMP)
+Contenido:
+Hola Yahzee Hinojosa,Tu código de verificación es:541785Vence en 15 minutos.
+
+==== 2026-12-03 14:20:41 ====
+Para: zz513c13-d@demo.local
+Asunto: Restablece tu contraseña de dueño
+Enviado por mail(): no (revisa configuración SMTP de WAMP)
+Contenido:
+Tu código es:514412Vence en 15 minutos.
+
+==== 2026-12-03 14:26:57 ====
+Para: zz646d15-d@demo.local
+Asunto: Restablece tu contraseña de dueño
+Enviado por mail(): no (revisa configuración SMTP de WAMP)
+Contenido:
+Tu código es:469477Vence en 15 minutos.
+
+==== 2026-12-03 14:32:34 ====
+Para: zzde8ebf-d@demo.local
+Asunto: Restablece tu contraseña de dueño
+Enviado por mail(): no (revisa configuración SMTP de WAMP)
+Contenido:
+Tu código es:784344Vence en 15 minutos.
+
+==== 2026-12-03 14:34:31 ====
+Para: zz276e0a-d@demo.local
+Asunto: Restablece tu contraseña de dueño
+Enviado por mail(): no (revisa configuración SMTP de WAMP)
+Contenido:
+Tu código es:707885Vence en 15 minutos.
+
+==== 2026-12-03 14:43:04 ====
+Para: zz76a667-d@demo.local
+Asunto: Restablece tu contraseña de dueño
+Enviado por mail(): no (revisa configuración SMTP de WAMP)
+Contenido:
+Tu código es:180498Vence en 15 minutos.
+
+==== 2026-12-03 14:52:03 ====
+Para: zzfe38d2-d@demo.local
+Asunto: Restablece tu contraseña de dueño
+Enviado por mail(): no (revisa configuración SMTP de WAMP)
+Contenido:
+Tu código es:206442Vence en 15 minutos.
+
+==== 2026-12-03 14:55:08 ====
+Para: donguero@minegocio.local
+Asunto: Restablece tu contraseña de dueño
+Enviado por mail(): no (revisa configuración SMTP de WAMP)
+Contenido:
+Tu código es:212247Vence en 15 minutos.
+
+==== 2026-12-03 15:03:54 ====
+Para: latia@minegocio.local
+Asunto: Restablece tu contraseña de dueño
+Enviado por mail(): no (revisa configuración SMTP de WAMP)
+Contenido:
+Tu código es:943855Vence en 15 minutos.
+
+==== 2026-12-03 15:27:04 ====
+Para: zzd0d854-d@demo.local
+Asunto: Restablece tu contraseña de dueño
+Enviado por mail(): no (revisa configuración SMTP de WAMP)
+Contenido:
+Tu código es:320515Vence en 15 minutos.
+
+==== 2026-12-03 15:30:51 ====
+Para: zz381fda-d@demo.local
+Asunto: Restablece tu contraseña de dueño
+Enviado por mail(): no (revisa configuración SMTP de WAMP)
+Contenido:
+Tu código es:662528Vence en 15 minutos.
+
